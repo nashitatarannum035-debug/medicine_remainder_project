@@ -1,0 +1,32 @@
+{% extends 'core/base.html' %}
+
+{% block content %}
+
+<h2>Dashboard</h2>
+
+<div class="grid">
+
+  <div class="card">
+    <h3>Upcoming Checkups</h3>
+
+    {% if checkups %}
+      <ul>
+        {% for c in checkups %}
+          <li>{{ c.doctor_name }} - {{ c.date_time }}</li>
+        {% endfor %}
+      </ul>
+    {% else %}
+      <p>No checkups scheduled</p>
+    {% endif %}
+  </div>
+
+  <div class="card">
+    <h3>Quick Actions</h3>
+    <a href="{% url 'add_medicine' %}">Add Medicine</a><br>
+    <a href="{% url 'prescription_add' %}">Add Prescription</a><br>
+    <a href="{% url 'checkup_add' %}">Add Doctor Checkup</a>
+  </div>
+
+</div>
+
+{% endblock %}

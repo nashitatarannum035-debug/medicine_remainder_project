@@ -1,0 +1,96 @@
+html {
+  scroll-behavior: smooth;
+}
+
+#home, #features, #about, #contact {
+  scroll-margin-top: 90px;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* NAVBAR */
+.nav {
+  position: absolute;
+  top: 0;
+  width: 100%;
+  padding: 20px 60px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 10;
+  color: white;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.menu a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: white;
+}
+
+.btn-nav {
+  background: #ff5b5b;
+  padding: 8px 16px;
+  border-radius: 6px;
+}
+
+.btn-nav.outline {
+  background: transparent;
+  border: 1px solid white;
+}
+
+/* HERO SECTION */
+.hero {
+  height: 100vh;
+  background: url("../img/landing-bg.jpg") center/cover no-repeat;
+  position: relative;
+  display: flex;
+  align-items: center;
+  padding-left: 80px;
+}
+
+/* dark overlay like Travel-X */
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.45);
+}
+
+/* CONTENT ON IMAGE */
+.hero-content {
+  position: relative;
+  color: white;
+  max-width: 500px;
+}
+
+.hero-content .small {
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+}
+
+.hero-content h1 {
+  font-size: 48px;
+  margin-bottom: 15px;
+}
+
+.hero-content .desc {
+  margin-bottom: 25px;
+  line-height: 1.6;
+}
+
+.btn-hero {
+  background: #ff5b5b;
+  padding: 14px 28px;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  font-size: 16px;
+}

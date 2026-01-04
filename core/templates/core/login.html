@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Login</title>
+  <link rel="stylesheet" href="/static/core/style.css">
+</head>
+<body>
+<div class="container small">
+  <h2>Login</h2>
+  <form method="post">
+    {% csrf_token %}
+    <label>Username</label>
+    <input name="username" required>
+
+    <label>Password</label>
+    <input name="password" type="password" required>
+
+    <button type="submit">Login</button>
+  </form>
+
+  <p>Don't have an account? <a href="/register/">Register</a></p>
+</div>
+</body>
+</html>

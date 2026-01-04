@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <title>Medicine Reminder</title>
+  <link rel="stylesheet" href="/static/core/style.css">
+</head>
+<body>
+  <nav class="nav">
+    <a href="/">Dashboard</a>
+    <a href="/medicine/list/">Medicine</a>
+    <a href="/dose/history/">History</a>
+    <a href="/prescription/add/">Prescription</a>
+    <a href="/checkup/add/">Doctor Checkup</a>
+    <a href="/logout/">Logout</a>
+  </nav>
+
+  <div class="container">
+    {% if messages %}
+      <div class="msg">
+        {% for m in messages %}<p>{{ m }}</p>{% endfor %}
+      </div>
+    {% endif %}
+    {% block content %}{% endblock %}
+  </div>
+
+  <script src="/static/core/app.js"></script>
+</body>
+</html>

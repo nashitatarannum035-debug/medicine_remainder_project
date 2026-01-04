@@ -1,0 +1,71 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Medicine Reminder</title>
+  <link rel="stylesheet" href="{% static 'core/landing.css' %}">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="nav">
+  <div class="logo">Med-Reminder</div>
+
+  <nav class="menu">
+    <a href="#home" id="'homeBtn">Home</a>
+    <a href="#features">Features</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+    <a class="btn-nav" href="{% url 'register' %}">Register</a>
+    <a class="btn-nav outline" href="{% url 'login' %}">Login</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="overlay"></div>
+
+  <div class="hero-content">
+    <p class="small">Stay Healthy</p>
+    <h1>Medicine Reminder<br>System</h1>
+    <p class="desc">
+      Never miss your medicine.<br>
+      Smart reminders, history & doctor checkups.
+    </p>
+    <a class="btn-hero" href="{% url 'register' %}">Get Started</a>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section id="features" class="page">
+  <h2>Features</h2>
+  <p>Medicine reminders, dose history, doctor checkups</p>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="page light">
+  <h2>About</h2>
+  <p>This is a Medicine Reminder System</p>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="page">
+  <h2>Contact</h2>
+  <p>Email: support@medireminder.com</p>
+</section>
+
+<script>
+  window.addEventListener("DOMContentLoaded", function () {
+    const btn = document.getElementById("homeBtn");
+    if (!btn) return;
+
+    btn.addEventListener("click", function (e) {
+      e.preventDefault();
+      window.scrollTo({ top: 0, left: 0, behavior: "smooth" });
+    });
+  });
+</script>
+
+</body>
+</html>

@@ -1,0 +1,17 @@
+{% extends "core/base.html" %}
+{% block content %}
+<h2>Dose History</h2>
+<p>Working ✅</p>
+
+
+<table>
+  <tr><th>Medicine</th><th>Status</th><th>Time</th></tr>
+  {% for r in rows %}
+  <tr>
+    <td>{{ r.medicine.name }}</td>
+    <td>{{ r.status }}</td>
+    <td>{{ r.created_at }}</td>
+  </tr>
+  {% endfor %}
+</table>
+{% endblock %}
